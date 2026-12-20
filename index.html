@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, initial-scale=1" />
+  <title>Academy Wrapped 2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       STAGE — all slides are injected here by script.js
+       ============================================================ -->
+  <main id="stage" role="main"></main>
+
+  <!-- ============================================================
+       NAVIGATION UI
+       ============================================================ -->
+  <button id="nav-prev" aria-label="Vorherige Folie" title="Zurück (←)">&#8592;</button>
+  <div id="slide-counter" aria-live="polite" aria-atomic="true">01 / 17</div>
+  <button id="nav-next" aria-label="Nächste Folie" title="Weiter (→ oder Leertaste)">&#8594;</button>
+
+  <!-- Progress bar -->
+  <div id="progress-bar" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="14"></div>
+
+  <!-- Fullscreen hint -->
+  <div id="fullscreen-hint" aria-hidden="true">F — Fullscreen</div>
+
+  <!-- ============================================================
+       DATA + LOGIC
+       slides.js must load before script.js (provides SLIDES array)
+       ============================================================ -->
+  <script src="slides.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
